@@ -18,10 +18,22 @@ import org.jetbrains.compose.resources.painterResource
 
 import aloud.sharedui.generated.resources.Res
 import aloud.sharedui.generated.resources.compose_multiplatform
+import com.zeyadmamoun.aloud.data.network.RemoteDataSource
+import com.zeyadmamoun.aloud.data.network.mapper.toDomain
+import org.koin.compose.koinInject
 
 @Composable
 @Preview
 fun App() {
+
+    val remoteDataSource = koinInject<RemoteDataSource>()
+
+    LaunchedEffect(Unit){
+        val data = remoteDataSource.searchPodcasts("جت علينا")
+        val domainData = data.toDomain()
+        println(domainData.size)
+    }
+
     MaterialTheme {
         var showContent by remember { mutableStateOf(false) }
         Column(

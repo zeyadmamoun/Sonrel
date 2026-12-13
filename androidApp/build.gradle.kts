@@ -13,6 +13,9 @@ kotlin {
 dependencies {
     implementation(project(":sharedUI"))
 
+    implementation(platform(libs.koin.bom))
+    implementation(libs.koin.android)
+
     implementation(libs.androidx.activity.compose)
 
     implementation(libs.compose.uiToolingPreview)
