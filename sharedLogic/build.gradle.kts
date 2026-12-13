@@ -17,7 +17,7 @@ kotlin {
         }
     }
     android {
-        namespace = "com.zeyadmamoun.aloud.sharedLogic"
+        namespace = "com.zeyadmamoun.sonrel.sharedLogic"
         compileSdk {
             version = release(libs.versions.android.compileSdk.get().toInt()) {
                 minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()

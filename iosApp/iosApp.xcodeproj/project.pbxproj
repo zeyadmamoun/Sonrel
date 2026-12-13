@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		AACE4D25A122F61EE35EAFBD /* Aloud.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aloud.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AACE4D25A122F61EE35EAFBD /* Sonrel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sonrel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -59,7 +59,7 @@
 		4D2887C1D992A7A2155DB761 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AACE4D25A122F61EE35EAFBD /* Aloud.app */,
+				AACE4D25A122F61EE35EAFBD /* Sonrel.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,7 +87,7 @@
 			packageProductDependencies = (
 			);
 			productName = iosApp;
-			productReference = AACE4D25A122F61EE35EAFBD /* Aloud.app */;
+			productReference = AACE4D25A122F61EE35EAFBD /* Sonrel.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */

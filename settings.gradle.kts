@@ -1,4 +1,4 @@
-rootProject.name = "Aloud"
+rootProject.name = "Sonrel"
 
 pluginManagement {
     repositories {

@@ -23,7 +23,7 @@ dependencies {
 }
 
 android {
-    namespace = "com.zeyadmamoun.aloud"
+    namespace = "com.zeyadmamoun.sonrel"
     compileSdk {
         version = release(libs.versions.android.compileSdk.get().toInt()) {
             minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
@@ -31,7 +31,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.zeyadmamoun.aloud"
+        applicationId = "com.zeyadmamoun.sonrel"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1
